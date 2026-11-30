@@ -1,11 +1,10 @@
 Package: LMVolTest
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Microbiome Volatility Testing via Mixed Effects Models
 Version: 0.1.0
-Author: Who wrote it
-Maintainer: The package maintainer <yourself@somewhere.net>
-Description: More about what it does (maybe more than one line)
-    Use four spaces when indenting paragraphs within the Description.
-License: What license is it under?
+Author: Lisa Ji
+Maintainer: Anna Plantinga <amp9@williams.edu>
+Description: 
+License: GPL (>= 3)
 Encoding: UTF-8
 LazyData: true
